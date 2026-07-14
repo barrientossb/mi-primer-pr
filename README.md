@@ -1,6 +1,6 @@
 # Mi primer PR
 
-Este es un repositorio de practica para aprneder el flujo de Pull Requests en GitHub.
+Este es un repositorio de practica para aprender el flujo de Pull Requests en GitHub.
 
 ## Que hace este proyecto
 
